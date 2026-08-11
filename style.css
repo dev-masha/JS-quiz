@@ -1,0 +1,29 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+button {
+    padding: 10px 20px;
+    margin-bottom: 20px;
+}
+
+#quoteContainer {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.quote-card {
+    border: 1px solid black;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.quote-text {
+    font-size: 18px;
+}
+
+.author {
+    font-weight: bold;
+}
